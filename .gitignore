@@ -53,3 +53,10 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+gcd_sub
+gcd_mod
+gcd_bin
+gcd_sub_cli
+gcd_mod_cli
+gcd_bin_cli
